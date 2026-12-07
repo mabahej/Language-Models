@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+gpt2_weights/
+sms_spam_collection/
+sms_spam_collection.zip
+train.csv
+test.csv
