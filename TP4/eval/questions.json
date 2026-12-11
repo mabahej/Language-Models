@@ -1,0 +1,62 @@
+[
+  {
+    "id": "q1",
+    "question": "Quels sont les sujets de PFE proposés ?",
+    "expected_doc_type": "email"
+  },
+  {
+    "id": "q2",
+    "question": "Comment valider une UE ?",
+    "expected_doc_type": "admin_pdf"
+  },
+  {
+    "id": "q3",
+    "question": "What is the date of the exam of the Language Models course?",
+    "expected_doc_type": "email"
+  },
+  {
+    "id": "q4",
+    "question": "Quelle est la date limite pour envoyer sa candidature à un sujet de PFE ?",
+    "expected_doc_type": "email"
+  },
+  {
+    "id": "q5",
+    "question": "Qui contacter pour poser une question sur les sujets de PFE annoncés ?",
+    "expected_doc_type": "email"
+  },
+  {
+    "id": "q6",
+    "question": "Quelles sont les consignes communiquées pour rendre le prochain TP de modèles de langage ?",
+    "expected_doc_type": "email"
+  },
+  {
+    "id": "q7",
+    "question": "Le cours de modèles de langage a-t-il annoncé un changement de salle ou d’horaire ?",
+    "expected_doc_type": "email"
+  },
+  {
+    "id": "q8",
+    "question": "Quelle est la procédure à suivre en cas d’absence à un examen ?",
+    "expected_doc_type": "admin_pdf"
+  },
+  {
+    "id": "q9",
+    "question": "Quelles conditions faut-il remplir pour passer en année supérieure ?",
+    "expected_doc_type": "admin_pdf"
+  },
+  {
+    "id": "q10",
+    "question": "Quelles sont les règles de rattrapage si une UE n’est pas validée ?",
+    "expected_doc_type": "admin_pdf"
+  },
+  {
+    "id": "q11",
+    "question": "What sanctions can apply to cheating during an exam?",
+    "expected_doc_type": "admin_pdf"
+  },
+  {
+    "id": "q12",
+    "question": "Quels justificatifs sont nécessaires pour faire reconnaître une absence ?",
+    "expected_doc_type": "admin_pdf"
+  }
+]

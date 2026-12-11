@@ -1,0 +1,9 @@
+/data/admin_pdfs/*
+!/data/admin_pdfs/.gitkeep
+/data/emails/*
+!/data/emails/.gitkeep
+/data/cache/*
+!/data/cache/.gitkeep
+/chroma_db/
+/.venv/
+__pycache__/
